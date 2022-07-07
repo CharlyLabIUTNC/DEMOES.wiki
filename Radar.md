@@ -13,9 +13,7 @@
 # Points affichés sur le Radar:
 L’utilisateur correspond au point rouge, les établissements correspond aux points bleus.
 
-Calcule la distance entre le client et chaque université, 
-       * si cette distance est inférieure au rayon, on garde sa position et on affiche un point bleu dans le cercle, 
-       * sinon on affiche le point d’intérêt sur le bord du radar.
+Calcule la distance entre le client et chaque université, si cette distance est inférieure au rayon, on garde sa position et on affiche un point bleu dans le cercle, sinon on affiche le point d’intérêt sur le bord du radar.
 
 # Fonctionnalité
 | nom | Description | Default Value |
