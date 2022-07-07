@@ -18,11 +18,11 @@
 3. Calcule la distance entre le client et chaque université, si cette distance est inférieure au rayon, on garde sa position et on affiche un point bleu dans le cercle, sinon on affiche le point d’intérêt sur le bord du radar.
 
 # Fonctionnalités
-| Nom | Description | Default Value |
+| Nom | Description |
 |------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|
-| transformPosition(data, curLatitude, curLongitude, dataTransform)     | Il permet de transformer tous les points d’intérêt à l'extérieur du radar pour afficher le point d’intérêt sur le bord du radar| 1 |                                                                                                                                                                        
-| clacDistance(lat1, lng1, lat2, lng2) | Il permet de calculer la distance entre l'utilisateur et l'Université | 2 |
-| createChart(dataEtabli, dataUser) | Il permet de créer le nuage de points | 3 |
-| aleatoire() | Il permet de débugger le cercle | 3 |
+| transformPosition(data, curLatitude, curLongitude, dataTransform)     | Il permet de transformer tous les points d’intérêt à l'extérieur du radar pour afficher le point d’intérêt sur le bord du radar|                                                                                                                                                                   
+| clacDistance(lat1, lng1, lat2, lng2) | Il permet de calculer la distance entre l'utilisateur et l'Université |
+| createChart(dataEtabli, dataUser) | Il permet de créer le nuage de points |
+| aleatoire() | Il permet de debugger le cercle |
 
 
