@@ -1,4 +1,4 @@
-# Caractéristiques de Radar:
+# Caractéristiques de Radar
 
 1. Le radar représente une section séparée sur l'écran indiquant où se trouvent les POI autour de l’utilisateur. 
 
@@ -10,7 +10,7 @@
 ![unnamed](https://user-images.githubusercontent.com/108279518/177775141-780a8675-442d-470d-9369-1d193adea87c.gif)
 
 
-# Points affichés sur le Radar:
+# Points affichés sur le Radar
 1. L’utilisateur correspond au point rouge, les établissements correspond aux points bleus.
 
 2. Définis le rayon du cercle est 0.8km.
