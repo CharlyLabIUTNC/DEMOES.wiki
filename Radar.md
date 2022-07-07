@@ -1,14 +1,21 @@
-Caractéristiques de Radar:
+##Caractéristiques de Radar:
 
 Le radar représente une section séparée sur l'écran indiquant où se trouvent les POI autour de l’utilisateur. Chaque POI peut avoir une représentation dans l'élément radar, généralement indiquée par un petit point. Détecter des directions ainsi que l'orientation. Utiliser les coordonnées GPS de l’utilisateur pour les mettre en relation avec les coordonnées GPS des POI.
 
 
 ![unnamed](https://user-images.githubusercontent.com/108279518/177775141-780a8675-442d-470d-9369-1d193adea87c.gif)
 
+
+##Points affichés sur le Radar:
+L’utilisateur correspond au point rouge, les établissements correspond aux points bleus.
+
+Calcule la distance entre le client et chaque université, si cette distance est inférieure au rayon, on garde sa position et on affiche un point bleu dans le cercle, sinon on affiche le point d’intérêt sur le bord du radar.
+
+
 Fonctionnalité
-| Property   | Description | Default Value |
+| nom | Description | Default Value |
 |------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|
-| transformPosition(data, curLatitude, curLongitude, dataTransform)     | Whether to show a message when GPS signal is under the `positionMinAccuracy`                  | false |                                                                                                                                                                        | true          |
+| transformPosition(data, curLatitude, curLongitude, dataTransform)     |  | false |                                                                                                                                                                        | true          |
 | positionMinAccuracy        | Minimum accuracy allowed for position signal    | 100 |
 | minDistance        | If set, places with a distance from the user lower than this value, are not showed. Only a positive value is allowed. Value is in meters.    | 0 (disabled) |
 
