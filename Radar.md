@@ -20,8 +20,9 @@
 # Fonctionnalités
 | Nom | Description | Default Value |
 |------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|
-| transformPosition(data, curLatitude, curLongitude, dataTransform)     | Il permet de transformer tous les points d’intérêt à l'extérieur du radar pour afficher le point d’intérêt sur le bord du radar| 1 |                                                                                                                                                                        | 2          |
+| transformPosition(data, curLatitude, curLongitude, dataTransform)     | Il permet de transformer tous les points d’intérêt à l'extérieur du radar pour afficher le point d’intérêt sur le bord du radar| 1 |                                                                                                                                                                        
 | clacDistance(lat1, lng1, lat2, lng2) | Il permet de calculer la distance entre l'utilisateur et l'Université | 2 |
 | createChart(dataEtabli, dataUser) | Il permet de créer le nuage de points | 3 |
+| aleatoire() | Il permet de débugger le cercle | 3 |
 
 
