@@ -1,3 +1,5 @@
+AR.js Documenttation: https://ar-js-org.github.io/AR.js-Docs/location-based/#gps-camera
+
 # gps-camera
 
 **Required**: yes  
