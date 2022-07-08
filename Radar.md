@@ -1,4 +1,4 @@
-# Caractéristiques
+# 1. Caractéristiques
 
 1. Le radar représente une section séparée sur l'écran indiquant où se trouvent les POI autour de l’utilisateur. 
 
@@ -10,14 +10,14 @@
 ![unnamed](https://user-images.githubusercontent.com/108279518/177775141-780a8675-442d-470d-9369-1d193adea87c.gif)
 
 
-# Points affichés
+# 2. Points affichés
 1. L’utilisateur correspond au point rouge, les établissements correspond aux points bleus.
 
 2. Définis le rayon du cercle est 0.8km.
 
 3. Calcule la distance entre le client et chaque université, si cette distance est inférieure au rayon, on garde sa position et on affiche un point bleu dans le cercle, sinon on affiche le point d’intérêt sur le bord du radar.
 
-# Fonctionnalités
+# 3. Fonctionnalités
 | Nom | Description |
 |------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | transformPosition(data, curLatitude, curLongitude, dataTransform)     | Il permet de transformer tous les points d’intérêt à l'extérieur du radar pour afficher le point d’intérêt sur le bord du radar|                                                                                                                                                                   
