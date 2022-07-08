@@ -16,9 +16,16 @@ De plus, comme vous pouvez le voir sur l'exemple ci-dessus, nous devons égaleme
 
 | Property   | Description | Default Value |
 |------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|
-| alert     | Indique s'il faut afficher un message lorsque le signal GPS est sous le `positionMinAccuracy` | false |                                                                                                                                                                        | true          |
-| positionMinAccuracy        | Minimum accuracy allowed for position signal    | 100 |
-| minDistance        | If set, places with a distance from the user lower than this value, are not showed. Only a positive value is allowed. Value is in meters.    | 0 (disabled) |
+| alert | Indique s'il faut afficher un message lorsque le signal GPS est sous le `positionMinAccuracy` | false |                                                                                                                                                                        | true |
+| positionMinAccuracy | Précision minimale autorisée pour le signal de position | 100 |
+| minDistance | S'il est défini, les lieux dont la distance par rapport à l'utilisateur est inférieure à cette valeur ne sont pas affichés. Seule une valeur positive est autorisée. La valeur est en mètres. | 0 (désactivé) |
+| maxDistance | S'il est défini, les lieux dont la distance par rapport à l'utilisateur est supérieure à cette valeur ne sont pas affichés. Seule une valeur positive est autorisée. La valeur est en mètres. | 0 (désactivé) |
+| simulateLatitude | Ce réglage vous permet de simuler la latitude de la caméra, pour faciliter les tests. | 0 (désactivé)
+| simulateLongitude | Ce réglage vous permet de simuler la longitude de la caméra, pour faciliter les tests. | 0 (désactivé)
+| simulateAltitude | Ce réglage vous permet de simuler l'altitude de la caméra en mètres au-dessus du niveau de la mer, pour faciliter les tests. | 0 (désactivé)
+| gpsMinDistance | Ce paramètre vous permet de contrôler la distance à laquelle la caméra doit se déplacer, en mètres, pour générer un événement de mise à jour GPS. Utile pour empêcher le « saut » du contenu augmenté en raison de petits changements de position fréquents. | 5 |
+| gpsTimeInterval | Ce réglage vous permet de contrôler la fréquence d'obtention d'une nouvelle position GPS. Si une position GPS précédente est mise en cache, la position mise en cache sera utilisée plutôt qu'une nouvelle position si son "âge" est inférieur à cette valeur, en millisecondes. Ce paramètre est passé directement à la méthode de l'API Geolocation watchPosition(). | 0 (toujours utiliser la nouvelle position, non mise en cache)
+ 
 
 # gps-entity-place
 
@@ -27,5 +34,5 @@ Ce composant rend chaque entité traçable par GPS. Cela attribue une position m
 Il nécessite la latitude et la longitude en tant que paramètre de chaîne unique (exemple avec a-image une primitive frame):
 
 ```HTML
-<a-image color="yellow" gps-entity-place="latitude: <your-latitude>; longitude: <your-longitude>"/>
+<a-image gps-entity-place="latitude: <your-latitude>; longitude: <your-longitude>"/>
 ```
