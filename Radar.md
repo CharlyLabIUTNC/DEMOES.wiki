@@ -19,12 +19,11 @@ Lorsque l’utilisateur bouge :
 * Recalculer les distances aux points restants en fonction de l’emplacement de l’utilisateur.
 * Radar fonctionne en temps réel et met à jour la position des POI autour de l’utilisateur.
 
-Exemple de l'IUT Nancy Charlemagne
 > ![unnamed](https://user-images.githubusercontent.com/108279518/177948991-22c31266-9c0a-49d0-adce-90cf34aec725.png)
+> Exemple de l'IUT Nancy Charlemagne
 
-Exemple de Campus Lettres et Sciences Humaines de Nancy
 > ![unnamed (1)](https://user-images.githubusercontent.com/108279518/177949005-b4ddfe3b-fccc-4e22-baa3-f8aa19945cc7.png)
-
+> Exemple de Campus Lettres et Sciences Humaines de Nancy
 
 # 4. Fonctionnalités
 | Nom | Description |
