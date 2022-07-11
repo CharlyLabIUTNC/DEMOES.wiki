@@ -42,7 +42,7 @@ Il nécessite la latitude et la longitude en tant que paramètre de chaîne uniq
 Ce composant permet de définir la forme de cursor.
 ### Propriétés
 
-| Propriété | Description | Value par défaut |
+| Attribut | Cartographie des composants | Value par défaut |
 |------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|
 | radiusInner | Rayon du trou intérieur de l'anneau. | 1 | 
 | radiusOuter | Rayon du bord extérieur de l'anneau. | 1 | 
