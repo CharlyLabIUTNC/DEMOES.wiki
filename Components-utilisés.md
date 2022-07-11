@@ -14,9 +14,9 @@ De plus, comme vous pouvez le voir sur l'exemple ci-dessus, nous devons égaleme
 
 ### Propriétés
 
-| Property   | Description | Default Value |
+| Property   | Description | Value par défaut |
 |------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|
-| alert | Indique s'il faut afficher un message lorsque le signal GPS est sous le `positionMinAccuracy` | false |                                                                                                                                                                        | true |
+| alert | Indique s'il faut afficher un message lorsque le signal GPS est sous le `positionMinAccuracy` | false |                                                                                                                                              
 | positionMinAccuracy | Précision minimale autorisée pour le signal de position | 100 |
 | minDistance | S'il est défini, les lieux dont la distance par rapport à l'utilisateur est inférieure à cette valeur ne sont pas affichés. Seule une valeur positive est autorisée. La valeur est en mètres. | 0 (désactivé) |
 | maxDistance | S'il est défini, les lieux dont la distance par rapport à l'utilisateur est supérieure à cette valeur ne sont pas affichés. Seule une valeur positive est autorisée. La valeur est en mètres. | 0 (désactivé) |
@@ -38,5 +38,17 @@ Il nécessite la latitude et la longitude en tant que paramètre de chaîne uniq
 ```
 
 # ring
+
+Ce composant permet de définir la forme de cursor.
+### Propriétés
+
+| Property   | Description | Value par défaut |
+|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|
+| radiusInner | Rayon du trou intérieur de l'anneau. | 1 | 
+| radiusOuter | Rayon du bord extérieur de l'anneau. | 1 | 
+| segmentsTheta | Nombre de segments. Un nombre plus élevé signifie que l'anneau sera plus rond. | 32 | 
+| segmentsPhi | Nombre de triangles dans chaque face définis par segmentsTheta. | 8 | 
+| thetaStart | Angle de départ en degrés. | 0 | 
+| thetaLength | Angle central en degrés. | 360 | 
 
 
