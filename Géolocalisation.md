@@ -16,7 +16,7 @@
 | showSlidesGeo(n) | Lorsque l'utilisateur passer tutoriel, son point d'indicateur correspondant va afficher en gris foncé, sinon en gris claire |
 | setCookie(cname, cvalue, exdays) | Il permet de mettre en place des cookie | 
 | sendXhrPromise(url) | Il permet de récupérer des datas |
-| getDistance(lat1, lng1, lat2, lng2) | Il permet de calculer la distance entre l'utilisateur et l'Université de Lorrainev |
+| getDistance(lat1, lng1, lat2, lng2) | Il permet de calculer la distance entre l'utilisateur et l'Université de Lorraine |
 | createSlide(nbImage, images) | Il permet de créer des images coulissantes |
 | createDot(nbImage) | Il permet de créer des point d'indice |
 
