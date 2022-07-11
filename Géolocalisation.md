@@ -1,7 +1,8 @@
 # 1. Caractéristiques
 
-* 
-
+* Les points d’intérêt basé sur le gps permettant afficher l'objet virtuel dans le monde réel
+* Un panneau informative permettant voir plus informations
+* Un tutoriel permettant des fonctionnements
 
 # 2. Fonctionnalités
 | Nom | Description |
