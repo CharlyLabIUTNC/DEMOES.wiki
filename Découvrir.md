@@ -11,4 +11,8 @@ Au début, tous ces ULs sont affichés sous forme de carte. Si on tape quelque c
 # 2. Fonctionnalités
 | Nom | Description |
 |------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| filtrer() | Il permet de filtrer les résultats et cette fonction sera appelée lorsque le champ de texte changera |                                                                                                                                                                   
+| filtrer() | Il permet de filtrer les résultats et cette fonction sera appelée lorsque le champ de texte changera |  
+| setCookie(cname, cvalue, exdays) | Il permet de mettre en place des cookie | 
+| sendXhrPromise(url) | Il permet de récupérer des datas |
+
+                                                                                                                                                                 
