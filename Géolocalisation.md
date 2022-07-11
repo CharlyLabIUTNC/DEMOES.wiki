@@ -8,7 +8,7 @@
 | Nom | Description |
 |------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | generatePOIS(places) | Il permet de générer des points d'intérêt |                                                                                                                                                                   
-| getCurPosition(options) | Il permet de récupérer position courant |
+| getCurPosition(options) | Il permet de récupérer position courante |
 | closeModal() | Il permet de fermer un panneau informative |
 | displayContenu(n) | Il permet d'afficher contenu de tutoriel |
 | plusSlides(n) | Il permet de passer tutoriel suivant |
