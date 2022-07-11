@@ -36,3 +36,7 @@ Il nécessite la latitude et la longitude en tant que paramètre de chaîne uniq
 ```HTML
 <a-image gps-entity-place="latitude: <your-latitude>; longitude: <your-longitude>"/>
 ```
+
+# ring
+
+
